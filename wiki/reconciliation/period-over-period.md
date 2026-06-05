@@ -6,7 +6,7 @@ indicators of discrepancy.
 ## Inputs
 
 Aggregated fees grouped by `bank` × `fee_type` × `currency` × `period`, from any
-[data source](../data-sources/snowflake.md). Pull enough history for a stable baseline:
+[data source](../data-sources/analytics-dbt.md). Pull enough history for a stable baseline:
 
 - **Monthly (MoM):** current month + at least the prior 12 months.
 - **Daily (DoD):** current day vs. same weekday in prior weeks (fees are often weekly-seasonal)

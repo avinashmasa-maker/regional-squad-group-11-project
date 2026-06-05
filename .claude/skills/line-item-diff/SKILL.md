@@ -16,7 +16,6 @@ Follow [`wiki/reconciliation/line-item-diff.md`](../../../wiki/reconciliation/li
 1. Scope to the candidate and the two periods (current vs. baseline).
 2. Pull the most granular line items for both periods from the
    [data source](../../../wiki/data-sources/analytics-dbt.md) — prefer dbt models, else
-   [Snowflake](../../../wiki/data-sources/snowflake.md), else
    [statements](../../../wiki/data-sources/statement-files.md).
 3. Match line items across periods → buckets: **new**, **dropped**, **changed** (beyond
    [tolerance](../../../wiki/reconciliation/thresholds.md)).

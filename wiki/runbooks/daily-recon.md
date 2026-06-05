@@ -8,8 +8,7 @@ Quick day-over-day check to catch immediate anomalies in daily-charged fees.
    + trailing average. See [period-over-period](../reconciliation/period-over-period.md).
 2. **Pick data source** (in priority order, use what's available):
    1. [Analytics / dbt](../data-sources/analytics-dbt.md)
-   2. [Snowflake](../data-sources/snowflake.md)
-   3. [Statement files](../data-sources/statement-files.md) in `data/<partner>/`
+   2. [Statement files](../data-sources/statement-files.md) in `data/<partner>/`
    If none available → write a report saying so and stop (see step 7).
 3. **Canonicalize** raw invoice lines into the
    [canonical Wise taxonomy](../domain/wise-taxonomy.md) using each partner's

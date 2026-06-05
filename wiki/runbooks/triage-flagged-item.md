@@ -18,7 +18,7 @@ a specific bank/fee.
    in [partner-banks](../domain/partner-banks.md). Is the new rate contractually allowed?
 5. **Cross-source confirm:** statement vs. ledger
    ([statement files](../data-sources/statement-files.md) vs.
-   [Snowflake](../data-sources/snowflake.md) / [dbt](../data-sources/analytics-dbt.md)).
+   [dbt](../data-sources/analytics-dbt.md)).
 6. **Conclude** with one of: *expected (explain)* / *likely over-charge (evidence)* /
    *needs bank follow-up (what to ask)*. Include the escalation contact from
    [partner-banks](../domain/partner-banks.md) if follow-up is needed.

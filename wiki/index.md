@@ -12,7 +12,6 @@ the links rather than guessing.
 - [Glossary](domain/glossary.md) — Wise + banking terms
 
 ## Data sources (how to get the numbers)
-- [Snowflake](data-sources/snowflake.md) — `sf-reader` MCP: tables, columns, sample queries
 - [Analytics / dbt](data-sources/analytics-dbt.md) — curated fee line-item models
 - [Statement files](data-sources/statement-files.md) — partner invoices (PDF) in `data/<partner>/`
 - [Invoice mapping](data-sources/invoice-mapping.md) — per-partner crosswalk CSVs → canonical taxonomy

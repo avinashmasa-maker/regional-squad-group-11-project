@@ -30,7 +30,7 @@ much, and likely why.
    - currency / FX effect
 6. **Cross-check sources** where possible: statement vs. ledger
    ([statement files](../data-sources/statement-files.md) vs.
-   [Snowflake](../data-sources/snowflake.md)). A figure that disagrees between sources is the
+   [dbt](../data-sources/analytics-dbt.md)). A figure that disagrees between sources is the
    strongest discrepancy signal.
 
 ## Output per driver

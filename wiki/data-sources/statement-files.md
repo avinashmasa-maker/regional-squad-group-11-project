@@ -32,8 +32,8 @@ These are **PDFs**, not structured data — extract, then map to canonical field
 4. **Canonicalize** each line via the partner's
    [crosswalk](invoice-mapping.md) (the `map-invoice` skill) → `wise_category /
    wise_subcategory / wise_fee_type`. Unmapped lines are surfaced, not dropped.
-5. Compare canonical totals against the ledger view ([Snowflake](snowflake.md) /
-   [dbt](analytics-dbt.md)) — a mismatch is a prime discrepancy.
+5. Compare canonical totals against the ledger view ([dbt](analytics-dbt.md)) — a mismatch is
+   a prime discrepancy.
 
 ## Raw fields to extract per line item
 

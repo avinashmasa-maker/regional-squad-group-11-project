@@ -9,8 +9,7 @@ checks. This is the primary discrepancy-catching run.
    3-month average. See [period-over-period](../reconciliation/period-over-period.md).
 2. **Gather sources** — for the monthly run, try to use **all** available, because
    cross-source mismatch is the strongest signal:
-   - Ledger view: [Analytics / dbt](../data-sources/analytics-dbt.md) or
-     [Snowflake](../data-sources/snowflake.md)
+   - Ledger view: [Analytics / dbt](../data-sources/analytics-dbt.md)
    - Billed view: [statement files](../data-sources/statement-files.md) in `data/<partner>/`
 3. **Canonicalize** every billed invoice line into the
    [canonical Wise taxonomy](../domain/wise-taxonomy.md) via each partner's

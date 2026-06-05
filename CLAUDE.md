@@ -28,7 +28,7 @@ rather than guessing.
 - `/reconcile-fees` — top-level orchestrator (runs the whole loop)
 - `/period-compare` — period-over-period comparison only
 - `/line-item-diff` — analytics-MCP line-item investigation
-- `/fee-report` — render findings into a report + summary
+- `/fee-report` — render findings into a report + Slack summary (includes invoice analysis & mapping traceability)
 
 ## Data tools (MCP)
 
