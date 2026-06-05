@@ -1,0 +1,19 @@
+partner_category,partner_subcategory,partner_line_item_pattern,match_type,wise_category,wise_subcategory,wise_fee_type,notes
+# Citi -> Wise crosswalk. Derived from the observed Citi invoice (Dec/Nov 2025 report).
+# Provisional: verify against the banker's authoritative Citi->Wise mapping spreadsheet.
+# Column contract: see wiki/data-sources/invoice-mapping.md. match_type = exact|contains|regex.
+# Put specific patterns above broad ones; first match wins.
+"Funds Transfer Debits","Outbound","Commercial Repaired Debits",contains,"Payments","Outbound Transfer","outbound_repaired_debit","manual-repair outbound debit"
+"Funds Transfer Debits","Outbound","Commercial STP Book Debits",contains,"Payments","Outbound Transfer","outbound_stp_book_debit",""
+"Funds Transfer Debits","Outbound","Commercial STP Chips/Fed",contains,"Payments","Outbound Transfer","outbound_stp_clearing_debit","CHIPS/Fed clearing"
+"Funds Transfer Debits","Outbound","Treasury STP Book Debits",contains,"Treasury","Outbound Transfer","treasury_stp_book_debit",""
+"Funds Transfer Credits","Inbound","Credits with Advice",contains,"Payments","Inbound Transfer","inbound_credit_advice",""
+"FT Investigations","Inquiry","Inquiries/Investigations - Moderate",contains,"Investigations","Inquiry","investigation_moderate",""
+"FT Investigations","Inquiry","Inquiries/Investigations - Simple",contains,"Investigations","Inquiry","investigation_simple",""
+"ACH Services","Block","ACH Debit/Credit Block",contains,"ACH","Block Service","ach_block",""
+"Account Services","Balance Reporting","ABRS-Bal Reporting - SWIFT Msgs",contains,"Reporting","Balance Reporting","balance_reporting_swift",""
+"Account Services","Statements","SWIFT Interim Statement",contains,"Reporting","Statements","interim_statement",""
+"Account Services","Statements","Account Statement - Manual Hard Copy",contains,"Reporting","Statements","account_statement_hardcopy",""
+"Account Services","Maintenance","Account Maintenance",contains,"Account","Maintenance","account_maintenance","flat monthly"
+"CitiDirect","Maintenance","CitiDirect - Maintenance Non-Resident",contains,"Account","Maintenance","platform_maintenance","flat monthly"
+"Payment Account Services","Protection","FVT Claim Protect Fee",contains,"Protection","Fraud","fvt_claim_protect",""

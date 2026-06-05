@@ -1,5 +1,6 @@
 # Input statements / invoices may contain sensitive data — keep the folder, ignore contents
 data/*
+data
 !data/.gitkeep
 
 # Generated reports — keep the folder, ignore generated output
